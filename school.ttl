@@ -1,0 +1,165 @@
+@prefix ex: <http://example.org/elementary#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix schema: <http://schema.org/> .
+
+#################################
+# 6학년 국어 (학생 직접 시청·활용 가능)
+#################################
+
+ex:6국01-01 a ex:Achievement ;
+    dc:title "대화에서 생략된 내용을 추론하며 듣는다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0B> ;
+    schema:audience "초등학생" .
+
+ex:6국01-02 a ex:Achievement ;
+    dc:title "주장을 파악하고 이유나 근거의 타당성을 평가하며 듣는다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0C> ;
+    schema:audience "초등학생" .
+
+ex:6국01-03 a ex:Achievement ;
+    dc:title "질문하며 적극적으로 듣고 말한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0D> ;
+    schema:audience "초등학생" .
+
+ex:6국01-04 a ex:Achievement ;
+    dc:title "면담의 절차를 이해하고 알맞게 면담한다" ;
+    schema:educationalResource <https://www.ebs.co.kr/kprimary/clip/list?subjectCd=KOR> ;
+    schema:audience "초등학생" .
+
+ex:6국01-05 a ex:Achievement ;
+    dc:title "자료를 선별하여 매체를 활용해 발표한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0E> ;
+    schema:audience "초등학생" .
+
+ex:6국01-06 a ex:Achievement ;
+    dc:title "토의에 협력적으로 참여한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0F> ;
+    schema:audience "초등학생" .
+
+ex:6국01-07 a ex:Achievement ;
+    dc:title "절차와 근거를 지켜 토론한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0G> ;
+    schema:audience "초등학생" .
+
+ex:6국02-01 a ex:Achievement ;
+    dc:title "글의 구조를 고려하여 요약한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0H> ;
+    schema:audience "초등학생" .
+
+ex:6국02-02 a ex:Achievement ;
+    dc:title "문맥을 고려하여 생략·함축 표현을 추론한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0N0H> ;
+    schema:audience "초등학생" .
+
+ex:6국02-03 a ex:Achievement ;
+    dc:title "글의 타당성과 표현의 적절성을 평가한다" ;
+    schema:educationalResource <https://www.kpf.or.kr/front/contents.do?contId=CONT000000000003> ;
+    schema:audience "초등학생" .
+
+#################################
+# 6학년 사회 (어린이 전용·국가기관)
+#################################
+
+ex:6사04-01 a ex:Achievement ;
+    dc:title "선사 시대와 고조선의 생활을 추론한다" ;
+    schema:educationalResource <https://kids.museum.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사04-02 a ex:Achievement ;
+    dc:title "고대 사람들의 생활을 역사 자료로 추론한다" ;
+    schema:educationalResource <https://kids.history.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사04-03 a ex:Achievement ;
+    dc:title "고려 시대 사람들의 생활을 이해한다" ;
+    schema:educationalResource <https://kids.history.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사05-01 a ex:Achievement ;
+    dc:title "조선 시대 유교 문화의 영향을 파악한다" ;
+    schema:educationalResource <https://kids.museum.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사05-02 a ex:Achievement ;
+    dc:title "조선 후기와 개항기 생활 변화를 이해한다" ;
+    schema:educationalResource <https://kids.history.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사06-01 a ex:Achievement ;
+    dc:title "일제강점기의 생활과 저항을 이해한다" ;
+    schema:educationalResource <https://www.much.go.kr/children/> ;
+    schema:audience "초등학생" .
+
+ex:6사06-02 a ex:Achievement ;
+    dc:title "광복과 전쟁이 생활에 미친 영향을 파악한다" ;
+    schema:educationalResource <https://kids.history.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사08-01 a ex:Achievement ;
+    dc:title "선거의 의미와 시민 참여를 이해한다" ;
+    schema:educationalResource <https://kids.nec.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사08-02 a ex:Achievement ;
+    dc:title "국가기관과 삼권분립을 이해한다" ;
+    schema:educationalResource <https://kids.constitution.go.kr/> ;
+    schema:audience "초등학생" .
+
+ex:6사08-03 a ex:Achievement ;
+    dc:title "미디어를 비판적으로 이해한다" ;
+    schema:educationalResource <https://www.kpf.or.kr/front/contents.do?contId=CONT000000000003> ;
+    schema:audience "초등학생" .
+
+#################################
+# 6학년 과학 (실험·관찰 중심)
+#################################
+
+ex:6과01-01 a ex:Achievement ;
+    dc:title "지층의 형성 과정을 이해한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0S06> ;
+    schema:audience "초등학생" .
+
+ex:6과01-02 a ex:Achievement ;
+    dc:title "퇴적암을 분류한다" ;
+    schema:educationalResource <https://www.science.go.kr/contents/view?cntntsId=CNTS000000000000001> ;
+    schema:audience "초등학생" .
+
+ex:6과01-03 a ex:Achievement ;
+    dc:title "화석의 생성 과정과 가치를 이해한다" ;
+    schema:educationalResource <https://www.sciencecenter.go.kr/children/> ;
+    schema:audience "초등학생" .
+
+ex:6과02-01 a ex:Achievement ;
+    dc:title "빛의 필요성을 이해한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0S07> ;
+    schema:audience "초등학생" .
+
+ex:6과02-02 a ex:Achievement ;
+    dc:title "빛의 직진·반사·굴절을 이해한다" ;
+    schema:educationalResource <https://www.sciencecenter.go.kr/children/> ;
+    schema:audience "초등학생" .
+
+ex:6과02-03 a ex:Achievement ;
+    dc:title "거울과 렌즈를 활용한 장치를 만든다" ;
+    schema:educationalResource <https://www.science.go.kr/children/> ;
+    schema:audience "초등학생" .
+
+ex:6과03-01 a ex:Achievement ;
+    dc:title "용해 현상을 이해한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0S08> ;
+    schema:audience "초등학생" .
+
+ex:6과03-02 a ex:Achievement ;
+    dc:title "용액의 진하기를 비교한다" ;
+    schema:educationalResource <https://primary.ebs.co.kr/course/view?courseId=BM0S08> ;
+    schema:audience "초등학생" .
+
+ex:6과03-03 a ex:Achievement ;
+    dc:title "생활 속 용액 활용 사례를 조사한다" ;
+    schema:educationalResource <https://www.science.go.kr/children/> ;
+    schema:audience "초등학생" .
+
+ex:6과04-01 a ex:Achievement ;
+    dc:title "뼈와 근육의 움직임 원리를 이해한다" ;
+    schema:educationalResource <https://www.sciencecenter.go.kr/children/> ;
+    schema:audience "초등학생" .
